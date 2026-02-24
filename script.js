@@ -7,7 +7,7 @@ let scoreboard = null;
 let correctStreak = 0;
 
 const questionsByGrade = {
-  1: [
+  8: [
    { q: "5² = ?", options: [10, 25, 15], correctIndex: 1 },
   { q: "√144 = ?", options: [10, 12, 14], correctIndex: 1 },
   { q: "Solve: 3x = 18", options: [6, 5, 9], correctIndex: 0 },
@@ -20,17 +20,9 @@ const questionsByGrade = {
   { q: "Value of 10²?", options: [100, 20, 200], correctIndex: 0 },
 
     { q: "Sum of angles in triangle?", options: ["180°", "360°", "90°"], correctIndex: 0 },
-  { q: "Area of rectangle 8×5?", options: [40, 30, 45], correctIndex: 0 },
-  { q: "Area of triangle base 10 height 6?", options: [30, 60, 16], correctIndex: 0 },
-  { q: "A 90° angle is?", options: ["Right angle", "Acute", "Obtuse"], correctIndex: 0 },
-  { q: "Opposite sides equal in?", options: ["Parallelogram", "Triangle", "Circle"], correctIndex: 0 },
-  { q: "Perimeter of square side 4?", options: [16, 12, 8], correctIndex: 0 },
-  { q: "Straight line angle?", options: ["180°", "90°", "360°"], correctIndex: 0 },
-  { q: "Volume of cuboid 3×4×5?", options: [60, 12, 20], correctIndex: 0 },
-  { q: "Hypotenuse if legs 6 & 8?", options: [10, 12, 14], correctIndex: 0 },
-  { q: "5 + (-3) = ?", options: [2, -2, 8], correctIndex: 0 }
+
   ],
-  2: [
+  9: [
     { q: "Expand: 3(x+2)", options: ["3x+6", "3x+2", "6x+2"], correctIndex: 0 },
   { q: "x² × x³ = ?", options: ["x^5", "x^6", "x^9"], correctIndex: 0 },
   { q: "Solve: 4x = 20", options: [5, 4, 6], correctIndex: 0 },
@@ -260,4 +252,5 @@ document.getElementById('enter-vr-btn').addEventListener('click', function() {
       });
     });
   }
+
 });
